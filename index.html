@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Click the button to Evalutae JS Expressions.</p>
+
+<button onclick="myFunction()">Try it</button>
+
+<p id="result"></p>
+
+<script>
+function myFunction() {
+    var x = 15;
+    var y = 25;
+    
+    var a = eval("x + y") + "<br>";
+    var b = eval("2 * 2") + "<br>";
+    var c = eval("y - x") + "<br>";
+    var d = eval("y / x") + "<br>";
+    
+    var res = a + b + c + d; // concatenates the string
+    
+    document.getElementById("result").innerHTML = res;
+}
+</script>
+
+</body>
+</html>
